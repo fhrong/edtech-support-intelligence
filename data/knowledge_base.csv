@@ -1,0 +1,8 @@
+issue_type,knowledge_topic,keywords,owning_team,priority_article
+login_access,Authentication,"identity, SSO, password resets",platform-support,KB-LOG-001
+course_progress,LMS Completion,progress events and completion rules,lms-support,KB-COU-001
+video_playback,Media Delivery,player behavior and CDN incidents,media-support,KB-VID-001
+payment_billing,Billing & Subscription,payment reconciliation and renewals,billing-support,KB-PAY-001
+content_sync,Content Publishing,replication and cache invalidation,content-operations,KB-CON-001
+integrations,Integrations,"webhooks, APIs and auth tokens",integrations,KB-INT-001
+reports_export,Analytics & Export,query performance and export limits,analytics-support,KB-REP-001
